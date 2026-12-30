@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/WeatherApp/static/css/main.c432c6ff.css",
+    "main.css": "/WeatherApp/static/css/main.6b2bb5b6.css",
     "main.js": "/WeatherApp/static/js/main.e6abfa3a.js",
     "index.html": "/WeatherApp/index.html",
-    "main.c432c6ff.css.map": "/WeatherApp/static/css/main.c432c6ff.css.map",
+    "main.6b2bb5b6.css.map": "/WeatherApp/static/css/main.6b2bb5b6.css.map",
     "main.e6abfa3a.js.map": "/WeatherApp/static/js/main.e6abfa3a.js.map"
   },
   "entrypoints": [
-    "static/css/main.c432c6ff.css",
+    "static/css/main.6b2bb5b6.css",
     "static/js/main.e6abfa3a.js"
   ]
 }
